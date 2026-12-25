@@ -232,7 +232,6 @@
   },
   "scripts": {
     "build": "tsc -p tsconfig.json && node tools/copy-assets.js",
-    "prestart": "npm run build",
     "start": "node dist/server.js",
     "dev": "npm run start:dev",
     "start:dev": "nodemon --ext ts,json --watch src --ignore dist --exec \"npm run build && node --enable-source-maps dist/server.js\"",
